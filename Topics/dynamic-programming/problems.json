@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T06:02:11.857Z",
+  "updatedAt": "2026-11-30T06:02:29.784Z",
   "problems": [
     {
       "frontendId": "5",
@@ -144,6 +144,26 @@
           "path": "0087-scramble-string/0087-scramble-string.cpp",
           "sha": "da39c253bafcb20ff168aacafb2252b0c9b05130",
           "lastSyncedAt": "2026-11-30T05:57:47.813Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "357",
+      "title": "Count Numbers with Unique Digits",
+      "slug": "count-numbers-with-unique-digits",
+      "problemName": "0357-count-numbers-with-unique-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-numbers-with-unique-digits/",
+      "folderPath": "0357-count-numbers-with-unique-digits/",
+      "readmePath": "0357-count-numbers-with-unique-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0357-count-numbers-with-unique-digits.cpp",
+          "path": "0357-count-numbers-with-unique-digits/0357-count-numbers-with-unique-digits.cpp",
+          "sha": "bc42c898f9351cb43a68443fefa7b5869dc28e5a",
+          "lastSyncedAt": "2026-11-30T06:02:29.784Z"
         }
       ]
     },
