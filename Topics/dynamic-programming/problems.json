@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T06:05:33.062Z",
+  "updatedAt": "2026-11-30T06:09:32.381Z",
   "problems": [
     {
       "frontendId": "5",
@@ -143,7 +143,7 @@
           "filename": "0087-scramble-string.cpp",
           "path": "0087-scramble-string/0087-scramble-string.cpp",
           "sha": "da39c253bafcb20ff168aacafb2252b0c9b05130",
-          "lastSyncedAt": "2026-11-30T05:57:47.813Z"
+          "lastSyncedAt": "2026-11-30T06:09:32.381Z"
         }
       ]
     },
