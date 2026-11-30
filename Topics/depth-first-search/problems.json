@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "depth-first-search",
+    "name": "Depth-First Search",
+    "tagId": "21"
+  },
+  "updatedAt": "2026-11-30T06:07:59.657Z",
+  "problems": [
+    {
+      "frontendId": "1038",
+      "title": "Binary Search Tree to Greater Sum Tree",
+      "slug": "binary-search-tree-to-greater-sum-tree",
+      "problemName": "1038-binary-search-tree-to-greater-sum-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/",
+      "folderPath": "1038-binary-search-tree-to-greater-sum-tree/",
+      "readmePath": "1038-binary-search-tree-to-greater-sum-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1038-binary-search-tree-to-greater-sum-tree.cpp",
+          "path": "1038-binary-search-tree-to-greater-sum-tree/1038-binary-search-tree-to-greater-sum-tree.cpp",
+          "sha": "9d2ab3e6a81ccc998844ca783ae6837c1d4fce3c",
+          "lastSyncedAt": "2026-11-30T06:07:59.657Z"
+        }
+      ]
+    }
+  ]
+}
