@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T06:12:52.051Z",
+  "updatedAt": "2026-11-30T06:13:32.257Z",
   "problems": [
     {
       "frontendId": "231",
@@ -83,7 +83,7 @@
           "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
           "sha": "8026b955c15ceb829561c630692740bf3c390325",
-          "lastSyncedAt": "2026-11-30T06:02:03.528Z"
+          "lastSyncedAt": "2026-11-30T06:13:32.257Z"
         }
       ]
     }
