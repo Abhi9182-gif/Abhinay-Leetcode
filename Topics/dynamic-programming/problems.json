@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-11-30T05:57:47.813Z",
+  "problems": [
+    {
+      "frontendId": "87",
+      "title": "Scramble String",
+      "slug": "scramble-string",
+      "problemName": "0087-scramble-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/scramble-string/",
+      "folderPath": "0087-scramble-string/",
+      "readmePath": "0087-scramble-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0087-scramble-string.cpp",
+          "path": "0087-scramble-string/0087-scramble-string.cpp",
+          "sha": "da39c253bafcb20ff168aacafb2252b0c9b05130",
+          "lastSyncedAt": "2026-11-30T05:57:47.813Z"
+        }
+      ]
+    }
+  ]
+}
