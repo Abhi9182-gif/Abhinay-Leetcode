@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-11-30T05:57:57.558Z",
+  "updatedAt": "2026-11-30T06:08:18.985Z",
   "problems": [
     {
       "frontendId": "85",
@@ -24,6 +24,26 @@
           "path": "0085-maximal-rectangle/0085-maximal-rectangle.cpp",
           "sha": "f59a6be859b14ed2c4e4645047e1ccb5369e3697",
           "lastSyncedAt": "2026-11-30T05:57:57.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1019",
+      "title": "Next Greater Node In Linked List",
+      "slug": "next-greater-node-in-linked-list",
+      "problemName": "1019-next-greater-node-in-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-node-in-linked-list/",
+      "folderPath": "1019-next-greater-node-in-linked-list/",
+      "readmePath": "1019-next-greater-node-in-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1019-next-greater-node-in-linked-list.cpp",
+          "path": "1019-next-greater-node-in-linked-list/1019-next-greater-node-in-linked-list.cpp",
+          "sha": "b53f60470cc043f957c53a9e0e435d6ed629b18b",
+          "lastSyncedAt": "2026-11-30T06:08:18.985Z"
         }
       ]
     }
