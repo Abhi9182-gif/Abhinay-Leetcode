@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:05:44.436Z",
+  "updatedAt": "2026-11-30T06:05:52.605Z",
   "problems": [
     {
       "frontendId": "9",
@@ -164,6 +164,26 @@
           "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.cpp",
           "sha": "3088529d43284614cf848bf6f3533f0405ca7ed1",
           "lastSyncedAt": "2026-11-30T06:02:11.857Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1281",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "problemName": "1281-subtract-the-product-and-sum-of-digits-of-an-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "folderPath": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "readmePath": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
+          "path": "1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
+          "sha": "3d030b8522738bb08810110eb95b2ff09e16cdcb",
+          "lastSyncedAt": "2026-11-30T06:05:52.605Z"
         }
       ]
     },
