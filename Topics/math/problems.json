@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:02:11.857Z",
+  "updatedAt": "2026-11-30T06:02:29.784Z",
   "problems": [
     {
       "frontendId": "70",
@@ -64,6 +64,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "7eef676619629a873126e2efe4a4b1188f662836",
           "lastSyncedAt": "2026-11-30T06:01:18.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "357",
+      "title": "Count Numbers with Unique Digits",
+      "slug": "count-numbers-with-unique-digits",
+      "problemName": "0357-count-numbers-with-unique-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-numbers-with-unique-digits/",
+      "folderPath": "0357-count-numbers-with-unique-digits/",
+      "readmePath": "0357-count-numbers-with-unique-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0357-count-numbers-with-unique-digits.cpp",
+          "path": "0357-count-numbers-with-unique-digits/0357-count-numbers-with-unique-digits.cpp",
+          "sha": "bc42c898f9351cb43a68443fefa7b5869dc28e5a",
+          "lastSyncedAt": "2026-11-30T06:02:29.784Z"
         }
       ]
     },
