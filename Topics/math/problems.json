@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:02:03.528Z",
+  "updatedAt": "2026-11-30T06:02:11.857Z",
   "problems": [
     {
       "frontendId": "70",
@@ -64,6 +64,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "7eef676619629a873126e2efe4a4b1188f662836",
           "lastSyncedAt": "2026-11-30T06:01:18.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "368",
+      "title": "Largest Divisible Subset",
+      "slug": "largest-divisible-subset",
+      "problemName": "0368-largest-divisible-subset",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-divisible-subset/",
+      "folderPath": "0368-largest-divisible-subset/",
+      "readmePath": "0368-largest-divisible-subset/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0368-largest-divisible-subset.cpp",
+          "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.cpp",
+          "sha": "3088529d43284614cf848bf6f3533f0405ca7ed1",
+          "lastSyncedAt": "2026-11-30T06:02:11.857Z"
         }
       ]
     },
