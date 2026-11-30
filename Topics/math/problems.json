@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:14:03.092Z",
+  "updatedAt": "2026-11-30T06:14:15.529Z",
   "problems": [
     {
       "frontendId": "9",
@@ -163,7 +163,7 @@
           "filename": "0343-integer-break.cpp",
           "path": "0343-integer-break/0343-integer-break.cpp",
           "sha": "556bd707d12eb54a34a69e0838dd90e3b84bfda9",
-          "lastSyncedAt": "2026-11-30T06:02:45.669Z"
+          "lastSyncedAt": "2026-11-30T06:14:15.529Z"
         }
       ]
     },
