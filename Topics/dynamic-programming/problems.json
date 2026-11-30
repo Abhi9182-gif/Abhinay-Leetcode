@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T05:58:36.885Z",
+  "updatedAt": "2026-11-30T05:58:47.182Z",
   "problems": [
+    {
+      "frontendId": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "problemName": "0010-regular-expression-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+      "folderPath": "0010-regular-expression-matching/",
+      "readmePath": "0010-regular-expression-matching/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0010-regular-expression-matching.cpp",
+          "path": "0010-regular-expression-matching/0010-regular-expression-matching.cpp",
+          "sha": "2287b1060496b5a9885453e41a10747a16b7152b",
+          "lastSyncedAt": "2026-11-30T05:58:47.182Z"
+        }
+      ]
+    },
     {
       "frontendId": "53",
       "title": "Maximum Subarray",
