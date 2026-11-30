@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:03:47.162Z",
+  "updatedAt": "2026-11-30T06:03:57.362Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "0085-maximal-rectangle/0085-maximal-rectangle.cpp",
           "sha": "f59a6be859b14ed2c4e4645047e1ccb5369e3697",
           "lastSyncedAt": "2026-11-30T05:57:57.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0120-triangle.cpp",
+          "path": "0120-triangle/0120-triangle.cpp",
+          "sha": "5561cf5c2d2c97bdbda10d7f134a0b306728f197",
+          "lastSyncedAt": "2026-11-30T06:03:57.362Z"
         }
       ]
     },
