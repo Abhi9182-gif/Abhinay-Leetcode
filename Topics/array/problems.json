@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:00:53.644Z",
+  "updatedAt": "2026-11-30T06:00:59.668Z",
   "problems": [
     {
       "frontendId": "53",
@@ -84,6 +84,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "577acebab46bb942762bce1fe78b2e649d9e566d",
           "lastSyncedAt": "2026-11-30T06:00:08.318Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0283-move-zeroes.cpp",
+          "path": "0283-move-zeroes/0283-move-zeroes.cpp",
+          "sha": "e97fc895d3acbc926e353af33839763897a60533",
+          "lastSyncedAt": "2026-11-30T06:00:59.668Z"
         }
       ]
     },
