@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T06:02:56.526Z",
+  "updatedAt": "2026-11-30T06:03:06.887Z",
   "problems": [
     {
       "frontendId": "5",
@@ -144,6 +144,26 @@
           "path": "0087-scramble-string/0087-scramble-string.cpp",
           "sha": "da39c253bafcb20ff168aacafb2252b0c9b05130",
           "lastSyncedAt": "2026-11-30T05:57:47.813Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "131",
+      "title": "Palindrome Partitioning",
+      "slug": "palindrome-partitioning",
+      "problemName": "0131-palindrome-partitioning",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+      "folderPath": "0131-palindrome-partitioning/",
+      "readmePath": "0131-palindrome-partitioning/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0131-palindrome-partitioning.cpp",
+          "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.cpp",
+          "sha": "d68df481bc93b656b54de63dfe61eae2a38bef63",
+          "lastSyncedAt": "2026-11-30T06:03:06.887Z"
         }
       ]
     },
