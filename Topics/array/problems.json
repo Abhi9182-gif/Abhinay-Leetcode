@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T06:08:38.207Z",
+  "updatedAt": "2026-11-30T06:08:50.100Z",
   "problems": [
     {
       "frontendId": "53",
@@ -424,6 +424,26 @@
           "path": "2500-delete-greatest-value-in-each-row/2500-delete-greatest-value-in-each-row.cpp",
           "sha": "1b0dc9b60bc366e3a4e201ef72f3824e132c6539",
           "lastSyncedAt": "2026-11-30T06:07:15.860Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2592",
+      "title": "Maximize Greatness of an Array",
+      "slug": "maximize-greatness-of-an-array",
+      "problemName": "2592-maximize-greatness-of-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-greatness-of-an-array/",
+      "folderPath": "2592-maximize-greatness-of-an-array/",
+      "readmePath": "2592-maximize-greatness-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2592-maximize-greatness-of-an-array.cpp",
+          "path": "2592-maximize-greatness-of-an-array/2592-maximize-greatness-of-an-array.cpp",
+          "sha": "6d55bebf6e5dbafab83ed4d3ca1bd0bcfa0ac66d",
+          "lastSyncedAt": "2026-11-30T06:08:50.100Z"
         }
       ]
     },
