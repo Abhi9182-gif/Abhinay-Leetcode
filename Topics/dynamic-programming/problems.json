@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T05:57:57.558Z",
+  "updatedAt": "2026-11-30T05:58:18.641Z",
   "problems": [
+    {
+      "frontendId": "72",
+      "title": "Edit Distance",
+      "slug": "edit-distance",
+      "problemName": "0072-edit-distance",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
+      "folderPath": "0072-edit-distance/",
+      "readmePath": "0072-edit-distance/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0072-edit-distance.cpp",
+          "path": "0072-edit-distance/0072-edit-distance.cpp",
+          "sha": "6475b3015c4f9896f392afba4237ff442dae9aa0",
+          "lastSyncedAt": "2026-11-30T05:58:18.641Z"
+        }
+      ]
+    },
     {
       "frontendId": "85",
       "title": "Maximal Rectangle",
