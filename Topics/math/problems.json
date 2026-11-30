@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T06:01:18.274Z",
+  "updatedAt": "2026-11-30T06:01:32.696Z",
   "problems": [
     {
       "frontendId": "70",
@@ -44,6 +44,26 @@
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "7eef676619629a873126e2efe4a4b1188f662836",
           "lastSyncedAt": "2026-11-30T06:01:18.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2413",
+      "title": "Smallest Even Multiple",
+      "slug": "smallest-even-multiple",
+      "problemName": "2413-smallest-even-multiple",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-even-multiple/",
+      "folderPath": "2413-smallest-even-multiple/",
+      "readmePath": "2413-smallest-even-multiple/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2413-smallest-even-multiple.cpp",
+          "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.cpp",
+          "sha": "31e0e83bd2a482041b3def19659419a13d600b4f",
+          "lastSyncedAt": "2026-11-30T06:01:32.696Z"
         }
       ]
     }
