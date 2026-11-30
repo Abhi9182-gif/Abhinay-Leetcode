@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-tree",
+    "name": "Binary Tree",
+    "tagId": "61057"
+  },
+  "updatedAt": "2026-11-30T06:04:51.367Z",
+  "problems": [
+    {
+      "frontendId": "96",
+      "title": "Unique Binary Search Trees",
+      "slug": "unique-binary-search-trees",
+      "problemName": "0096-unique-binary-search-trees",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees/",
+      "folderPath": "0096-unique-binary-search-trees/",
+      "readmePath": "0096-unique-binary-search-trees/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0096-unique-binary-search-trees.cpp",
+          "path": "0096-unique-binary-search-trees/0096-unique-binary-search-trees.cpp",
+          "sha": "625a2536e9d62e0a13d8b1634b07994fbf3cb6e2",
+          "lastSyncedAt": "2026-11-30T06:04:51.367Z"
+        }
+      ]
+    }
+  ]
+}
